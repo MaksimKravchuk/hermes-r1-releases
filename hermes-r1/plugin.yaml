@@ -1,0 +1,9 @@
+name: hermes-r1
+version: 1.0.0
+manifest_version: 2
+api_version: 1
+description: "Connect a Rabbit R1 running Hermes R1 by scanning a one-time QR code."
+author: MaksimKravchuk
+homepage: https://github.com/MaksimKravchuk/hermes-r1-releases
+python_dependencies:
+  - "qrcode==7.4.2"
